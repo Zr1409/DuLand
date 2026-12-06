@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not archived · WebVault</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:15vh auto;padding:0 24px;color:#222}code{background:#f2f2f2;padding:2px 6px;border-radius:4px;word-break:break-all}a{color:#0a66c2}</style>
+</head>
+<body>
+<h1>This page was not archived</h1>
+<p>The link points to a page of the original website that was not captured, so it is not available offline.</p>
+<p>Original URL: <code id="u"></code></p>
+<p>Capture it with: <code id="cmd"></code></p>
+<p><a href="javascript:history.back()">&larr; Go back</a></p>
+<script>var u=decodeURIComponent(location.hash.slice(1));document.getElementById('u').textContent=u||'(unknown)';document.getElementById('cmd').textContent='npm run archive -- '+(u||'<url>');</script>
+</body>
+</html>

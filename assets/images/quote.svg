@@ -1,0 +1,19 @@
+<svg  xmlns="http://www.w3.org/2000/svg"  x="0px" y="0px" width="200px" height="200px" viewBox="0 0 200 200">
+<defs>
+<linearGradient id="linear-gradient" x1="0" y1="0" x2="1" y2="1"  gradientUnits="objectBoundingBox">
+<stop offset="0%" stop-color="#e5dbbd">
+<animate attributeName="stop-color" values="#e5dbbd; #e5dbbd; #e5dbbd" dur="3s" repeatCount="indefinite"></animate>
+</stop>
+<stop offset="50%" stop-color="#e5dbbd"  stop-opacity="0.5">
+<animate attributeName="stop-color" values="#e5dbbd; #e5dbbd; #e5dbbd" dur="3s" repeatCount="indefinite"></animate>
+</stop>
+<stop offset="100%" stop-color="#e5dbbd">
+<animate attributeName="stop-color" values="#e5dbbd; #e5dbbd; #e5dbbd" dur="3s" repeatCount="indefinite"></animate>
+</stop>
+<animateTransform attributeName="gradientTransform" type="rotate" values="360 .5 .5;0 .5 .5" dur="8s" repeatCount="indefinite" />
+</linearGradient>
+</defs>
+<path fill="url(#linear-gradient)" stroke="#fff" d="M93.3,33.7c-17.4,10-30.8,16.9-36.2,38.6c25.5,4.4,40.9,26.2,35.1,55.1c-4.9,27.6-29.4,45-53.2,40.2
+c-28.4-5.1-41.4-33.9-35.3-66.2C20.5,13.1,93.3,33.7,93.3,33.7z M197.6,33.7c-17.4,10-30.8,16.9-36.2,38.6
+c25.5,4.4,40.9,26.2,35.1,55.1c-4.9,27.6-29.4,45-53.2,40.2c-28.4-5.1-41.4-33.9-35.3-66.2C124.8,13.1,197.6,33.7,197.6,33.7z"/>
+</svg>

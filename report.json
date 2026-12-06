@@ -1,0 +1,537 @@
+{
+  "website": "swanbay.com.vn",
+  "origin": "https://swanbay.com.vn",
+  "startUrl": "https://swanbay.com.vn/",
+  "output": "D:\\webvault\\exports\\swanbay.com.vn",
+  "exportedAt": "2026-12-06T18:53:22.801Z",
+  "layout": "structured",
+  "pages": {
+    "captured": 52,
+    "exported": 52,
+    "failed": 0,
+    "list": [
+      {
+        "url": "https://swanbay.com.vn/",
+        "file": "index.html",
+        "title": "SwanBay Saigon Riverside City"
+      },
+      {
+        "url": "https://swanbay.com.vn/404.html",
+        "file": "pages/404.html",
+        "title": "Trang thông báo lỗi 404"
+      },
+      {
+        "url": "https://swanbay.com.vn/album/75",
+        "file": "pages/album--75.html",
+        "title": ""
+      },
+      {
+        "url": "https://swanbay.com.vn/album/76",
+        "file": "pages/album--76.html",
+        "title": ""
+      },
+      {
+        "url": "https://swanbay.com.vn/album/77",
+        "file": "pages/album--77.html",
+        "title": ""
+      },
+      {
+        "url": "https://swanbay.com.vn/album/79",
+        "file": "pages/album--79.html",
+        "title": ""
+      },
+      {
+        "url": "https://swanbay.com.vn/album/80",
+        "file": "pages/album--80.html",
+        "title": ""
+      },
+      {
+        "url": "https://swanbay.com.vn/album/81",
+        "file": "pages/album--81.html",
+        "title": ""
+      },
+      {
+        "url": "https://swanbay.com.vn/album/82",
+        "file": "pages/album--82.html",
+        "title": ""
+      },
+      {
+        "url": "https://swanbay.com.vn/album/83",
+        "file": "pages/album--83.html",
+        "title": ""
+      },
+      {
+        "url": "https://swanbay.com.vn/chinh-sach-bao-mat.html",
+        "file": "pages/chinh-sach-bao-mat.html",
+        "title": "Chính Sách Bảo Mật"
+      },
+      {
+        "url": "https://swanbay.com.vn/co-hoi-tai-swanbay.html",
+        "file": "pages/co-hoi-tai-swanbay.html",
+        "title": "Cơ hội tại SwanBay"
+      },
+      {
+        "url": "https://swanbay.com.vn/co-hoi-tai-swanbay/giam-doc-quy-hoach-do-thi.html",
+        "file": "pages/co-hoi-tai-swanbay--giam-doc-quy-hoach-do-thi.html",
+        "title": "Giám Đốc Quy Hoạch Đô Thị"
+      },
+      {
+        "url": "https://swanbay.com.vn/co-hoi-tai-swanbay/nhan-vien-pha-che-phuc-vu-tai-swanbay.html",
+        "file": "pages/co-hoi-tai-swanbay--nhan-vien-pha-che-phuc-vu-tai-swanbay.html",
+        "title": "Nhân Viên Pha Chế - Phục Vụ Tại Swanbay"
+      },
+      {
+        "url": "https://swanbay.com.vn/cong-tra-cuu-bang-tri-tue-nhan-tao.html",
+        "file": "pages/cong-tra-cuu-bang-tri-tue-nhan-tao.html",
+        "title": "Cổng tra cứu bằng trí tuệ nhân tạo"
+      },
+      {
+        "url": "https://swanbay.com.vn/dat-lich-dich-vu-va-tien-ich.html",
+        "file": "pages/dat-lich-dich-vu-va-tien-ich.html",
+        "title": "Đặt lịch dịch vụ và tiện ích"
+      },
+      {
+        "url": "https://swanbay.com.vn/dieu-khoan-su-dung.html",
+        "file": "pages/dieu-khoan-su-dung.html",
+        "title": "Điều khoản sử dụng"
+      },
+      {
+        "url": "https://swanbay.com.vn/lien-he.html",
+        "file": "pages/lien-he.html",
+        "title": "Liên hệ"
+      },
+      {
+        "url": "https://swanbay.com.vn/phan-khu/garden-villas.html",
+        "file": "pages/phan-khu--garden-villas.html",
+        "title": "Garden Villas"
+      },
+      {
+        "url": "https://swanbay.com.vn/phan-khu/la-maison.html",
+        "file": "pages/phan-khu--la-maison.html",
+        "title": "La Maison"
+      },
+      {
+        "url": "https://swanbay.com.vn/phan-khu/le-centre.html",
+        "file": "pages/phan-khu--le-centre.html",
+        "title": "Le Centre"
+      },
+      {
+        "url": "https://swanbay.com.vn/phan-khu/marina-villas.html",
+        "file": "pages/phan-khu--marina-villas.html",
+        "title": "Marina Villas"
+      },
+      {
+        "url": "https://swanbay.com.vn/press-news/ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html",
+        "file": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html",
+        "title": "Hạ tầng tỷ USD - lực đẩy cho khu đô thị đảo SwanBay"
+      },
+      {
+        "url": "https://swanbay.com.vn/press-news/khu-do-thi-dao-swanbay-loi-the-vang-tu-ha-tang-ty-do-en.html",
+        "file": "pages/press-news--khu-do-thi-dao-swanbay-loi-the-vang-tu-ha-tang-ty-do-en.html",
+        "title": "Khu đô thị đảo SwanBay - lợi thế vàng từ hạ tầng tỷ đô"
+      },
+      {
+        "url": "https://swanbay.com.vn/press-news/tuyen-truyen-cong-tac-an-toan-ve-phong-chay-chua-chay-va-cuu-nan-cuu-ho-doi-voi-khu-do-thi-swanbay-en.html",
+        "file": "pages/press-news--tuyen-truyen-cong-tac-an-toan-ve-phong-chay-chua-chay-va-cuu-nan-cuu-ho-doi-voi-khu-do-thi-swanbay-en.html",
+        "title": "Tuyên truyền công tác an toàn về Phòng cháy, chữa cháy và Cứu nạn, cứu hộ đối với Khu đô thị SwanBay"
+      },
+      {
+        "url": "https://swanbay.com.vn/thanh-pho-dao-tu-nhien.html",
+        "file": "pages/thanh-pho-dao-tu-nhien.html",
+        "title": "Thành phố đảo tự nhiên"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-noi-bo.html",
+        "file": "pages/tin-noi-bo.html",
+        "title": "Tin nội bộ"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-noi-bo/oasia-swanbay-tung-buoc-hoan-thien-dien-mao-moi.html",
+        "file": "pages/tin-noi-bo--oasia-swanbay-tung-buoc-hoan-thien-dien-mao-moi.html",
+        "title": "Oasia SwanBay - Từng bước hoàn thiện diện mạo mới"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-noi-bo/swanbay-ky-ket-hop-tac-cung-best-western-hotels-resorts-nang-tam-quan-ly-van-hanh-tai-oasia-swanbay.html",
+        "file": "pages/tin-noi-bo--swanbay-ky-ket-hop-tac-cung-best-western-hotels-resorts-nang-tam-quan-ly-van-hanh-tai-oasia-swanbay.html",
+        "title": "SWANBAY KÝ KẾT HỢP TÁC CÙNG BEST WESTERN HOTELS & RESORTS, NÂNG TẦM QUẢN LÝ VẬN HÀNH TẠI OASIA SWANBAY"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-noi-bo/swanbay-thong-bao-dieu-chinh-lich-trinh-tau-swanbay-ngay-1911-21112026.html",
+        "file": "pages/tin-noi-bo--swanbay-thong-bao-dieu-chinh-lich-trinh-tau-swanbay-ngay-1911-21112026.html",
+        "title": "SWANBAY | THÔNG BÁO ĐIỀU CHỈNH LỊCH TRÌNH TÀU SWANBAY NGÀY 19/11 & 21/11/2026"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-bao-chi.html",
+        "file": "pages/tin-tuc-bao-chi.html",
+        "title": "Tin tức báo chí"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-bao-chi/bo-sung-16-tuyen-xe-buyt-ket-noi-san-bay-long-thanh.html",
+        "file": "pages/tin-tuc-bao-chi--bo-sung-16-tuyen-xe-buyt-ket-noi-san-bay-long-thanh.html",
+        "title": "Bổ sung 16 tuyến xe buýt kết nối sân bay Long Thành"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-bao-chi/bo-xay-dung-giao-tp-hcm-chu-tri-mo-rong-vanh-dai-3-tp-hcm-len-8-lan-xe.html",
+        "file": "pages/tin-tuc-bao-chi--bo-xay-dung-giao-tp-hcm-chu-tri-mo-rong-vanh-dai-3-tp-hcm-len-8-lan-xe.html",
+        "title": "Bộ Xây dựng giao TP.HCM chủ trì mở rộng vành đai 3 TP.HCM lên 8 làn xe"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-bao-chi/cac-hang-bay-chay-dua-chuan-bi-khai-thac-san-bay-long-thanh.html",
+        "file": "pages/tin-tuc-bao-chi--cac-hang-bay-chay-dua-chuan-bi-khai-thac-san-bay-long-thanh.html",
+        "title": "Các hãng bay chạy đua chuẩn bị khai thác Sân bay Long Thành"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-bao-chi/chinh-thuc-thong-xe-toan-tuyen-cao-toc-ben-luc-long-thanh-luc-0h-ngay-1-10.html",
+        "file": "pages/tin-tuc-bao-chi--chinh-thuc-thong-xe-toan-tuyen-cao-toc-ben-luc-long-thanh-luc-0h-ngay-1-10.html",
+        "title": "Chính thức thông xe toàn tuyến cao tốc Bến Lức - Long Thành lúc 0h ngày 1-10"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-bao-chi/dien-mao-17km-cau-can-vanh-dai-3-tphcm-truoc-ngay-thong-xe.html",
+        "file": "pages/tin-tuc-bao-chi--dien-mao-17km-cau-can-vanh-dai-3-tphcm-truoc-ngay-thong-xe.html",
+        "title": "Diện mạo 17km cầu cạn Vành đai 3 TPHCM trước ngày thông xe"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-bao-chi/ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay.html",
+        "file": "pages/tin-tuc-bao-chi--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay.html",
+        "title": "Hạ tầng tỷ USD - lực đẩy cho khu đô thị đảo SwanBay"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-bao-chi/khu-do-thi-dao-swanbay-loi-the-vang-tu-ha-tang-ty-do.html",
+        "file": "pages/tin-tuc-bao-chi--khu-do-thi-dao-swanbay-loi-the-vang-tu-ha-tang-ty-do.html",
+        "title": "Khu đô thị đảo SwanBay - lợi thế vàng từ hạ tầng tỷ đô"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-bao-chi/tong-luc-lam-duong-noi-tphcm-san-bay-long-thanh-truoc-ngay-2412.html",
+        "file": "pages/tin-tuc-bao-chi--tong-luc-lam-duong-noi-tphcm-san-bay-long-thanh-truoc-ngay-2412.html",
+        "title": "Tổng lực làm đường nối TPHCM - sân bay Long Thành trước ngày 24/12"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-bao-chi/tphcm-du-kien-khoi-cong-cau-can-gio-cau-phu-my-2-vao-thang-92027.html",
+        "file": "pages/tin-tuc-bao-chi--tphcm-du-kien-khoi-cong-cau-can-gio-cau-phu-my-2-vao-thang-92027.html",
+        "title": "TPHCM dự kiến khởi công cầu Cần Giờ, cầu Phú Mỹ 2 vào tháng 9/2027"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-bao-chi/tuyen-truyen-cong-tac-an-toan-ve-phong-chay-chua-chay-va-cuu-nan-cuu-ho-doi-voi-khu-do-thi-swanbay.html",
+        "file": "pages/tin-tuc-bao-chi--tuyen-truyen-cong-tac-an-toan-ve-phong-chay-chua-chay-va-cuu-nan-cuu-ho-doi-voi-khu-do-thi-swanbay.html",
+        "title": "Tuyên truyền công tác an toàn về Phòng cháy, chữa cháy và Cứu nạn, cứu hộ đối với Khu đô thị SwanBay"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-khac.html",
+        "file": "pages/tin-tuc-khac.html",
+        "title": "Tin tức khác"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-khac/mung-khai-truong-hdbank-dai-phuoc.html",
+        "file": "pages/tin-tuc-khac--mung-khai-truong-hdbank-dai-phuoc.html",
+        "title": "Mừng khai trương HDBank Đại Phước"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-khac/swanbay-saigon-riverside-city-dong-hanh-cung-green-sm-ket-noi-hanh-trinh-xanh-nang-tam-trai-nghiem.html",
+        "file": "pages/tin-tuc-khac--swanbay-saigon-riverside-city-dong-hanh-cung-green-sm-ket-noi-hanh-trinh-xanh-nang-tam-trai-nghiem.html",
+        "title": "SwanBay Saigon Riverside City Đồng Hành Cùng Green SM - Kết Nối Hành Trình Xanh, Nâng Tầm Trải Nghiệm"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc-khac/vikkafe-khai-truong-tai-swanbay.html",
+        "file": "pages/tin-tuc-khac--vikkafe-khai-truong-tai-swanbay.html",
+        "title": "Vikkafé khai trương tại SwanBay"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc/tin-noi-bo/hang-chuc-nghin-khan-gia-hoi-tu-tai-swanbay-trong-dem-quoc-khanh-29.html",
+        "file": "pages/tin-tuc--tin-noi-bo--hang-chuc-nghin-khan-gia-hoi-tu-tai-swanbay-trong-dem-quoc-khanh-29.html",
+        "title": "Hàng chục nghìn khán giả hội tụ tại SwanBay trong đêm Quốc khánh 2/9"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc/tin-noi-bo/khoi-cong-goi-thau-thiet-ke-va-thi-cong-noi-that-clubhouse-dai-phuoc-oasia-swanbay-1.html",
+        "file": "pages/tin-tuc--tin-noi-bo--khoi-cong-goi-thau-thiet-ke-va-thi-cong-noi-that-clubhouse-dai-phuoc-oasia-swanbay-1.html",
+        "title": "Khởi công gói thầu thiết kế và thi công nội thất Clubhouse – Đại Phước Oasia SwanBay"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc/tin-noi-bo/swanbay-hello-tomorrow-khoi-dong-he-sinh-thai-tien-ich-ngay-mai-bat-dau-tu-hom-nay.html",
+        "file": "pages/tin-tuc--tin-noi-bo--swanbay-hello-tomorrow-khoi-dong-he-sinh-thai-tien-ich-ngay-mai-bat-dau-tu-hom-nay.html",
+        "title": "SwanBay – Hello Tomorrow: Khởi động hệ sinh thái tiện ích, ngày mai bắt đầu từ hôm nay"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc/tin-noi-bo/swanbay-thong-bao-dieu-chinh-lich-trinh-tau-swanbay-va-xe-bus-ngay-19-21-22102026.html",
+        "file": "pages/tin-tuc--tin-noi-bo--swanbay-thong-bao-dieu-chinh-lich-trinh-tau-swanbay-va-xe-bus-ngay-19-21-22102026.html",
+        "title": "SwanBay | Thông báo điều chỉnh lịch trình Tàu SwanBay và Xe Bus ngày 19, 21 & 22/10/2026"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc/tin-noi-bo/to-chuc-thanh-cong-hoi-nghi-nha-chung-cu-phan-khu-6-voi-su-dong-hanh-tu-ubnd-xa-dai-phuoc.html",
+        "file": "pages/tin-tuc--tin-noi-bo--to-chuc-thanh-cong-hoi-nghi-nha-chung-cu-phan-khu-6-voi-su-dong-hanh-tu-ubnd-xa-dai-phuoc.html",
+        "title": "Tổ chức thành công Hội nghị Nhà chung cư Phân khu 6 với sự đồng hành từ UBND xã Đại Phước"
+      },
+      {
+        "url": "https://swanbay.com.vn/vi-tri.html",
+        "file": "pages/vi-tri.html",
+        "title": "Vị trí"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual-360.html",
+        "file": "pages/virtual-360.html",
+        "title": ""
+      }
+    ]
+  },
+  "assets": {
+    "css": 6,
+    "js": 14,
+    "image": 450,
+    "font": 18,
+    "media": 2,
+    "json": 4,
+    "other": 0,
+    "html": 0,
+    "otherHtml": 4
+  },
+  "links": {
+    "valid": 863,
+    "missing": 106,
+    "external": 347,
+    "missingList": [
+      {
+        "url": "https://swanbay.com.vn/home-page.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/subdivision/marina-villas-en.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/subdivision/garden-villas-en.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/subdivision/la-maison-en.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/subdivision/le-centre-en.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/natural-island-city.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/location.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/press-news.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/services-and-amenities.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/opportunities-at-swanbay.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/contact.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/press-news/www.youtube.com/@SwanBay.SaiGon.Riverside",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/ai-information-lookup-portal.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/terms-conditions.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/privacy-policy.html",
+        "from": "pages/press-news--ha-tang-ty-usd-luc-day-cho-khu-do-thi-dao-swanbay-en.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-noi-bo/hang-chuc-nghin-khan-gia-hoi-tu-tai-swanbay-trong-dem-quoc-khanh-29.html",
+        "from": "pages/tin-noi-bo--oasia-swanbay-tung-buoc-hoan-thien-dien-mao-moi.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-noi-bo/swanbay-hello-tomorrow-khoi-dong-he-sinh-thai-tien-ich-ngay-mai-bat-dau-tu-hom-nay.html",
+        "from": "pages/tin-noi-bo--oasia-swanbay-tung-buoc-hoan-thien-dien-mao-moi.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-noi-bo/swanbay-thong-bao-dieu-chinh-lich-trinh-tau-swanbay-va-xe-bus-ngay-19-21-22102026.html",
+        "from": "pages/tin-noi-bo--oasia-swanbay-tung-buoc-hoan-thien-dien-mao-moi.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-noi-bo/khoi-cong-goi-thau-thiet-ke-va-thi-cong-noi-that-clubhouse-dai-phuoc-oasia-swanbay-1.html",
+        "from": "pages/tin-noi-bo--oasia-swanbay-tung-buoc-hoan-thien-dien-mao-moi.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-noi-bo/www.youtube.com/@SwanBay.SaiGon.Riverside",
+        "from": "pages/tin-noi-bo--oasia-swanbay-tung-buoc-hoan-thien-dien-mao-moi.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/tin-tuc/tin-noi-bo/www.youtube.com/@SwanBay.SaiGon.Riverside",
+        "from": "pages/tin-tuc--tin-noi-bo--hang-chuc-nghin-khan-gia-hoi-tu-tai-swanbay-trong-dem-quoc-khanh-29.html"
+      }
+    ],
+    "downloads": 2
+  },
+  "resources": {
+    "missing": 17,
+    "missingList": [
+      {
+        "url": "https://swanbay.com.vn/images/favicon.png",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/css/style.css",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/images/expand.png",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/images/collapse.png",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/images/up.png",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/images/down.png",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/images/left.png",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/images/right.png",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/images/fullscreen.png",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/images/windowed.png",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/images/play.png",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/images/pause.png",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/js/screenfull.min.js",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/js/bowser.min.js",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/js/marzipano.js",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/data-01/data.js",
+        "from": "pages/virtual--01.html"
+      },
+      {
+        "url": "https://swanbay.com.vn/virtual/js/index.js",
+        "from": "pages/virtual--01.html"
+      }
+    ],
+    "external": 16,
+    "externalList": [
+      {
+        "url": "https://fonts.googleapis.com/",
+        "from": "index.html"
+      },
+      {
+        "url": "https://fonts.gstatic.com/",
+        "from": "index.html"
+      },
+      {
+        "url": "https://moonwebhub.online/vr360_swanbayskin3/production/logo.png",
+        "from": "pages/embed/moonwebhub.online--vr360_swanbayskin3--production.html"
+      },
+      {
+        "url": "https://moonwebhub.online/vr360_swanbayskin3/production/assets/index-DA259IGe.js",
+        "from": "pages/embed/moonwebhub.online--vr360_swanbayskin3--production.html"
+      },
+      {
+        "url": "https://moonwebhub.online/vr360_swanbayskin3/production/assets/index-D6PZaNcP.css",
+        "from": "pages/embed/moonwebhub.online--vr360_swanbayskin3--production.html"
+      },
+      {
+        "url": "https://baodongnai.com.vn/file/e7837c02876411cd0187645a2551379f/102026/img_8226_20261015033829.jpg?width=1800",
+        "from": "pages/tin-tuc-bao-chi--cac-hang-bay-chay-dua-chuan-bi-khai-thac-san-bay-long-thanh.html"
+      },
+      {
+        "url": "https://baodongnai.com.vn/file/e7837c02876411cd0187645a2551379f/102026/dsc_4650_20261015033903.jpg?width=1800",
+        "from": "pages/tin-tuc-bao-chi--cac-hang-bay-chay-dua-chuan-bi-khai-thac-san-bay-long-thanh.html"
+      },
+      {
+        "url": "https://scontent.fsgn5-2.fna.fbcdn.net/v/t39.30808-6/930021087_1639453274866086_6102051809968757771_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1366&ctp=s2048x1366&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=nKjkyI_AM2gQ7kNvwHCXAWT&_nc_oc=AdpywHILkR-tOuI5tlNdWKHqkt6x0yro_ezru-uFxCyxZZMuFU9rpUL62lYX34j9b7U&_nc_zt=23&_nc_ht=scontent.fsgn5-2.fna&_nc_gid=4-w3rT_6wSiYMfsWgL7GyQ&_nc_ss=7b3a8&oh=00_AQW0rbxQJiEVw1NLrXilK1cBtpqQ1pDKLvKXIoi-ALIqcw&oe=6B129434",
+        "from": "pages/tin-tuc-khac--mung-khai-truong-hdbank-dai-phuoc.html"
+      },
+      {
+        "url": "https://scontent.fsgn5-18.fna.fbcdn.net/v/t39.30808-6/914279617_1639453248199422_7522630451317663386_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1366&ctp=s2048x1366&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CHSNJnIf9sgQ7kNvwEPAYG-&_nc_oc=Adrn0uJbZFuIyJWBEfbc3lxJ9pdY6RN_VXgXSH2teEOPFyEDHQwo3LdpM8ksq_8Jlqo&_nc_zt=23&_nc_ht=scontent.fsgn5-18.fna&_nc_gid=lzCsRuGQsTArsTpToTUy3A&_nc_ss=7b3a8&oh=00_AQX2e9sin_pI_rUaW5hk8oMMC9GGjH1_CPluE9Fznq7Sfw&oe=6B1290A1",
+        "from": "pages/tin-tuc-khac--mung-khai-truong-hdbank-dai-phuoc.html"
+      },
+      {
+        "url": "https://scontent.fsgn5-15.fna.fbcdn.net/v/t39.30808-6/929519726_1639453354866078_2474417250304975544_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1366&ctp=s2048x1366&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=j58EWc8DTvUQ7kNvwHaJTbt&_nc_oc=AdrDcfP1Uki-wwUyhEN7ElwtqNq1qmTgMOpgbirFbq-ykLNOa3U2EATg0OyNqYlQPlg&_nc_zt=23&_nc_ht=scontent.fsgn5-15.fna&_nc_gid=SFRgU7Mxb3y4OO51h0jntg&_nc_ss=7b3a8&oh=00_AQXQaGTWt5LCerXJwTM438j8XGtbG1_Lyn5TZOatTH79YA&oe=6B12BF82",
+        "from": "pages/tin-tuc-khac--mung-khai-truong-hdbank-dai-phuoc.html"
+      },
+      {
+        "url": "https://scontent.fsgn5-14.fna.fbcdn.net/v/t39.30808-6/924011469_1639453371532743_2695634046586793930_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1366&ctp=s2048x1366&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=UrlZfybZnpsQ7kNvwEoGstN&_nc_oc=AdpRh-a83HlKMOWCnannKeSnyykFllv49bed-QbRyCJVn7Spc6TheyNuX4cd-vOHPHk&_nc_zt=23&_nc_ht=scontent.fsgn5-14.fna&_nc_gid=8XA2hrfT9MGJmYrDvIIXqw&_nc_ss=7b3a8&oh=00_AQUp7uoWifkjrqCKlrXShS5BOvAcawS-ZgUGeCxET1mxyQ&oe=6B129EF7",
+        "from": "pages/tin-tuc-khac--mung-khai-truong-hdbank-dai-phuoc.html"
+      },
+      {
+        "url": "https://scontent.fsgn5-14.fna.fbcdn.net/v/t39.30808-6/925947726_1639453388199408_4687417837622941301_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1366&ctp=s2048x1366&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3UVmw8kn12cQ7kNvwETaVj_&_nc_oc=AdqdlCt7wGD0wruXj7nlzbuvGmAErFROu5TspVRCeTTYLXJgyhtquO55QysSbLnciK0&_nc_zt=23&_nc_ht=scontent.fsgn5-14.fna&_nc_gid=GhDa6BS9YsM4KruOqIiUtA&_nc_ss=7b3a8&oh=00_AQWoD76UoJhB8rbpCNh3lKk_-a-6wZZLscTlbJ7x--h9Dg&oe=6B12A935",
+        "from": "pages/tin-tuc-khac--mung-khai-truong-hdbank-dai-phuoc.html"
+      },
+      {
+        "url": "https://scontent.fsgn5-1.fna.fbcdn.net/v/t39.30808-6/917081357_1639453334866080_910196730459633060_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1366&ctp=s2048x1366&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=N7eUZCBrwekQ7kNvwGEOyBO&_nc_oc=Adp0UQ_2ySLhVLKwMZfGrbGGJZkOKh9JuKfDI8E17x9y4FRlziUY9Jz6iohsaZRbB-M&_nc_zt=23&_nc_ht=scontent.fsgn5-1.fna&_nc_gid=cWjPIz1Wr4LGI4f7jBk2_A&_nc_ss=7b3a8&oh=00_AQVJBCAldbEHOUshgsSvPBscW3FM89Ym4eTDs9dW9_Asew&oe=6B12A91C",
+        "from": "pages/tin-tuc-khac--mung-khai-truong-hdbank-dai-phuoc.html"
+      },
+      {
+        "url": "https://scontent.fhan4-3.fna.fbcdn.net/v/t39.30808-6/755949173_1516044397206975_485362929959350560_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1151&ctp=s2048x1151&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=jEEM2DjQwdAQ7kNvwG0-n4P&_nc_oc=AdovYwwElZeZMJCoW7gJG3u8POHSpAo28CgsjV1yL7d72jonowDka3NpRWv6o_LovSc&_nc_zt=23&_nc_ht=scontent.fhan4-3.fna&_nc_gid=fJB2wblEM7v1YOSo9jV-xA&_nc_ss=7b2a8&oh=00_AQAYXpsF2rOY57GK3d_p6sN4B7UfoqtLzchUzhBdygzfcg&oe=6A6C87F2",
+        "from": "pages/tin-tuc--tin-noi-bo--to-chuc-thanh-cong-hoi-nghi-nha-chung-cu-phan-khu-6-voi-su-dong-hanh-tu-ubnd-xa-dai-phuoc.html"
+      },
+      {
+        "url": "https://scontent.fhan4-3.fna.fbcdn.net/v/t39.30808-6/756344000_1516044467206968_1126671578963634957_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1151&ctp=s2048x1151&_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_ohc=fXqD3x3nppEQ7kNvwH88X13&_nc_oc=AdqgsR10zibiQqERQtZIRviWYsYKDVCQFN0W4lgrkQG0VjlwK3j7yPDhvCArJkZO6cE&_nc_zt=23&_nc_ht=scontent.fhan4-3.fna&_nc_gid=IYdQgP24VlWlgo5ByaQx8w&_nc_ss=7b2a8&oh=00_AQBRJ_FLtuqFqfA7A9VaGTe2-GjoimbK66_PGiZffwlWXw&oe=6A6C7C03",
+        "from": "pages/tin-tuc--tin-noi-bo--to-chuc-thanh-cong-hoi-nghi-nha-chung-cu-phan-khu-6-voi-su-dong-hanh-tu-ubnd-xa-dai-phuoc.html"
+      },
+      {
+        "url": "https://scontent.fhan4-3.fna.fbcdn.net/v/t39.30808-6/755694463_1516044393873642_7412357377312894729_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1151&ctp=s2048x1151&_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ETyM5utmWDEQ7kNvwF9ZBJJ&_nc_oc=AdpCYojJPBk74RVecOu9jWAlD-54wTQjNXFMchYc_2LvS6ou3lcycvhUZ4UcJuUreS8&_nc_zt=23&_nc_ht=scontent.fhan4-3.fna&_nc_gid=Gm8kwuWILZo-H8EAGFpEdw&_nc_ss=7b2a8&oh=00_AQCQisnXiLUgOR-s5FonN3EcUtgqLTv4LWDjyVJBDQku8w&oe=6A6C708F",
+        "from": "pages/tin-tuc--tin-noi-bo--to-chuc-thanh-cong-hoi-nghi-nha-chung-cu-phan-khu-6-voi-su-dong-hanh-tu-ubnd-xa-dai-phuoc.html"
+      }
+    ],
+    "failedAtCapture": 11,
+    "soft404": 0
+  },
+  "absoluteSelfRefs": 4,
+  "files": 550,
+  "bytes": 150178947,
+  "entry": "index.html",
+  "backup": null,
+  "embedsOnline": 45,
+  "absoluteDownloadLinks": 2,
+  "brokenOnOrigin": {
+    "count": 0,
+    "list": []
+  },
+  "protected": {
+    "count": 0,
+    "list": []
+  },
+  "unfixableRefs": [],
+  "status": "SUCCESS_WITH_WARNINGS"
+}

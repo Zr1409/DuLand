@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"	 width="64px" height="64px" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="linear" x1="0" y1="0" x2="1" y2="1"  gradientUnits="objectBoundingBox">
+<stop offset="0%" stop-color="#f8cc7b">
+<animate attributeName="stop-color" values="#f8cc7b; #e5dbbd; #f8cc7b" dur="3s" repeatCount="indefinite"></animate>
+</stop>
+<stop offset="50%" stop-color="#fff">
+<animate attributeName="stop-color" values="#fff; #f8cc7b; #fff" dur="3s" repeatCount="indefinite"></animate>
+</stop>
+<stop offset="100%" stop-color="#e5dbbd">
+<animate attributeName="stop-color" values="#e5dbbd; #fff; #e5dbbd" dur="3s" repeatCount="indefinite"></animate>
+</stop>
+<animateTransform attributeName="gradientTransform" type="rotate" values="360 .5 .5;0 .5 .5" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+</defs>
+<path fill="url(#linear)" d="M62.3,39.6v10.1H43.2L33,59.8H27V49.7H1.7V4.2h32.9v5H6.7v35.5H32v9.1l9.1-9.1h16.2v-5.1H62.3z M27.7,22.6L44.6,5.7
+l16.9,16.9l-3.5,3.5l-3.3-3.3V37H34.6V22.9l-3.3,3.3L27.7,22.6z M44.6,12.8l-5.1,5.1V32h10.2V17.9L44.6,12.8z M11.8,39.6h17.7v-5
+H11.8V39.6z M11.8,24.4v5h10.1v-5H11.8z"/>
+</svg>
