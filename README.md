@@ -6,11 +6,6 @@ Exported by WebVault on 2026-12-06T18:53:22.801Z.
 
 Open `index.html` directly, or serve the folder (recommended, some scripts need http://):
 
-```
-npm run serve -- swanbay.com.vn --export
-# or any static server, e.g.
-npx serve .
-```
 
 All HTML/CSS references are rewritten to **relative** paths, so the folder works from any
 location. Layout: `index.html` (start page), `pages/` (other pages), `assets/css|js|images|fonts|media|data|files/`.
