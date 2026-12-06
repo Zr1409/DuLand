@@ -2,10 +2,6 @@
 
 Exported by WebVault on 2026-12-06T18:53:22.801Z.
 
-- Original site: https://swanbay.com.vn
-- Start page: https://swanbay.com.vn/ → `index.html`
-- Pages: 52 · CSS 6 · JS 14 · Images 450 · Fonts 18
-
 ## Run it
 
 Open `index.html` directly, or serve the folder (recommended, some scripts need http://):
