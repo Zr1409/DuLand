@@ -26,3 +26,12 @@ a[href*="facebook.com/swanbay"],a[href*="booking.swanbay"]{display:none!importan
     left:calc(50% - 323px);bottom:35px;width:54px;height:32px;transform:translate(-50%,50%);
     background:#fffbeb url(../images/logo-360.svg) center/auto 27px no-repeat;border-radius:999px}}
 @media (min-width:1536px){.video-wrap.virtual::after{left:calc(50% - 388px);bottom:39px;width:68px;height:40px;background-size:auto 34px}}
+/* DuLand: ẩn tour cho tới khi tải xong (màn hình tải của tour có logo cũ, lớp mờ chưa che kịp).
+   common.js thêm class .dl-ready cho #virtual_id sau khi iframe load xong 4 giây. */
+.video-wrap.virtual{background:#213c57}
+#virtual_id{opacity:0;transition:opacity .8s ease}
+#virtual_id.dl-ready{opacity:1}
+.video-wrap.virtual:has(#virtual_id:not(.dl-ready))::before{content:"";position:absolute;left:50%;top:50%;width:38px;height:38px;margin:-19px 0 0 -19px;
+  border:2px solid rgba(229,219,189,.25);border-top-color:#e5dbbd;border-radius:50%;animation:dlspin .9s linear infinite;z-index:2}
+.video-wrap.virtual:has(#virtual_id:not(.dl-ready))::after{opacity:0}
+@keyframes dlspin{to{transform:rotate(360deg)}}
