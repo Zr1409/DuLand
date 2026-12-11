@@ -35,3 +35,4 @@ a[href*="facebook.com/swanbay"],a[href*="booking.swanbay"]{display:none!importan
   border:2px solid rgba(229,219,189,.25);border-top-color:#e5dbbd;border-radius:50%;animation:dlspin .9s linear infinite;z-index:2}
 .video-wrap.virtual:has(#virtual_id:not(.dl-ready))::after{opacity:0}
 @keyframes dlspin{to{transform:rotate(360deg)}}
+.header .logo,.logo-footer{cursor:pointer}
