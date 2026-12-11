@@ -105,7 +105,7 @@ Tour 360° là một **iframe nhúng từ dịch vụ bên ngoài** (`moonwebhub
 
 - Logo dùng `assets/images/logo-360.svg`: bản cắt sát viền, màu navy `#213c57` của tour
 - Nền kem (`#fffbeb` → `#fefce8`), bo góc và đổ bóng lấy đúng theo thanh menu của tour, để hai bên liền mạch
-- Góc trái trên: logo gốc của tour được **làm mờ tan vào nền** (backdrop blur, viền tan dần), không đặt logo nào
+- Góc trái trên: logo DuLand (navy, không hộp) đặt đúng vị trí logo gốc, phía sau có lớp mờ nhỏ ôm sát để che logo cũ
 - Thanh menu dưới (chỉ có từ 1280px): logo đặt đúng chỗ logo cũ, cỡ 44px và 56px từ 1536px
 
 Số đo trong CSS lấy từ mã nguồn của tour. Nếu bên cung cấp tour đổi bố cục, chỉ cần chỉnh lại toạ độ trong khối CSS đó. Cách triệt để hơn là đặt làm tour 360° riêng mang thương hiệu DuLand.

@@ -9,16 +9,18 @@ a[href*="facebook.com/swanbay"],a[href*="booking.swanbay"]{display:none!importan
    Phủ logo DuLand (assets/images/logo-360.svg, navy #213c57 của tour) lên đúng vị trí logo cũ,
    dùng đúng màu nền kem (#fffbeb -> #fefce8), bo góc và đổ bóng của thanh menu tour cho đồng bộ.
    Số đo lấy từ mã nguồn tour:
-   - Logo góc trái của tour (top 12px, left 16px, rộng 90/115/130px): phủ một lớp làm mờ nền, viền tan dần, không đặt logo.
+   - Logo góc trái của tour (top 12px, left 16px, rộng 90/115/130px): lớp mờ nhỏ ôm sát che logo cũ, logo DuLand đặt đúng chỗ, không hộp.
    - Thanh menu dưới: chỉ hiện từ 1280px, fixed bottom 16px, logo rộng 44px (56px từ 1536px). */
 .video-list{--dl-cream:linear-gradient(90deg,#fffbeb,#fefce8);--dl-shadow:0 25px 50px -12px rgba(0,0,0,.25),0 2px 6px rgba(33,60,87,.06)}
-.video-list .logo{left:-30px!important;top:-34px!important;width:190px!important;height:170px!important;min-width:0!important;z-index:110!important;
-  pointer-events:none;transform:none!important;background:none!important;
-  -webkit-backdrop-filter:blur(48px) brightness(1.07) saturate(1.08);backdrop-filter:blur(48px) brightness(1.07) saturate(1.08);
-  -webkit-mask:radial-gradient(closest-side,#000 66%,transparent) 0 0/100% 100% no-repeat;mask:radial-gradient(closest-side,#000 66%,transparent) 0 0/100% 100% no-repeat}
-.video-list .logo:before,.video-list .logo:after{display:none!important}
-@media (min-width:768px){.video-list .logo{width:220px!important;height:190px!important}}
-@media (min-width:1280px){.video-list .logo{width:240px!important;height:205px!important}}
+.video-list .logo{left:-6px!important;top:-4px!important;width:134px!important;height:84px!important;min-width:0!important;z-index:110!important;
+  pointer-events:none;transform:none!important;background:none!important;box-shadow:none!important;
+  -webkit-backdrop-filter:blur(14px) brightness(1.05);backdrop-filter:blur(14px) brightness(1.05);
+  -webkit-mask:radial-gradient(closest-side,#000 80%,transparent);mask:radial-gradient(closest-side,#000 80%,transparent)}
+.video-list .logo:before{display:none!important}
+.video-list .logo:after{content:""!important;display:block!important;opacity:1!important;position:absolute!important;inset:16px 22px!important;width:auto!important;height:auto!important;
+  background:url(../images/logo-360.svg) center/contain no-repeat!important;transform:none!important;-webkit-mask:none!important;mask:none!important}
+@media (min-width:768px){.video-list .logo{width:159px!important;height:98px!important}}
+@media (min-width:1280px){.video-list .logo{width:174px!important;height:107px!important}}
 @media (min-width:1280px){
   .video-wrap.virtual::after{content:"";position:absolute;z-index:5;pointer-events:none;
     left:calc(50% - 323px);bottom:35px;width:54px;height:32px;transform:translate(-50%,50%);
