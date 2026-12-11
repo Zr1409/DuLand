@@ -1,7 +1,7 @@
 {
-  "name": "DuLand – Bất động sản",
+  "name": "DuLand Residences",
   "short_name": "DuLand",
-  "description": "DuLand – Bất động sản",
+  "description": "DuLand Residences",
   "start_url": "../../index.html",
   "display_override": [
     "window-controls-overlay"
