@@ -12,15 +12,15 @@ a[href*="facebook.com/swanbay"],a[href*="booking.swanbay"]{display:none!importan
    - Logo góc trái của tour (top 12px, left 16px, rộng 90/115/130px): lớp mờ nhỏ ôm sát che logo cũ, logo DuLand đặt đúng chỗ, không hộp.
    - Thanh menu dưới: chỉ hiện từ 1280px, fixed bottom 16px, logo rộng 44px (56px từ 1536px). */
 .video-list{--dl-cream:linear-gradient(90deg,#fffbeb,#fefce8);--dl-shadow:0 25px 50px -12px rgba(0,0,0,.25),0 2px 6px rgba(33,60,87,.06)}
-.video-list .logo{left:-14px!important;top:-10px!important;width:150px!important;height:100px!important;min-width:0!important;z-index:110!important;
+.video-list .logo{left:-18px!important;top:-16px!important;width:158px!important;height:146px!important;min-width:0!important;z-index:110!important;
   pointer-events:none;transform:none!important;background:none!important;box-shadow:none!important;
   -webkit-backdrop-filter:blur(30px) brightness(1.04);backdrop-filter:blur(30px) brightness(1.04);
   -webkit-mask:radial-gradient(closest-side,#000 86%,transparent);mask:radial-gradient(closest-side,#000 86%,transparent)}
 .video-list .logo:before{display:none!important}
-.video-list .logo:after{content:""!important;display:block!important;opacity:1!important;position:absolute!important;inset:16px 28px!important;width:auto!important;height:auto!important;
+.video-list .logo:after{content:""!important;display:block!important;opacity:1!important;position:absolute!important;inset:var(--dl-in,22px 32px 56px)!important;width:auto!important;height:auto!important;
   background:url(../images/logo-360.svg) center/contain no-repeat!important;transform:none!important;-webkit-mask:none!important;mask:none!important}
-@media (min-width:768px){.video-list .logo{left:-16px!important;top:-12px!important;width:180px!important;height:118px!important}}
-@media (min-width:1280px){.video-list .logo{left:-19px!important;top:-14px!important;width:200px!important;height:128px!important}}
+@media (min-width:768px){.video-list .logo{left:-24px!important;top:-20px!important;width:196px!important;height:172px!important;--dl-in:24px 36px 62px}}
+@media (min-width:1280px){.video-list .logo{left:-31px!important;top:-24px!important;width:224px!important;height:192px!important;--dl-in:26px 40px 70px}}
 @media (min-width:1280px){
   .video-wrap.virtual::after{content:"";position:absolute;z-index:5;pointer-events:none;
     left:calc(50% - 323px);bottom:35px;width:54px;height:32px;transform:translate(-50%,50%);
