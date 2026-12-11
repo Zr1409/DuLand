@@ -1,7 +1,7 @@
 {
-  "name": "SwanBay Saigon City",
-  "short_name": "SwanBay Saigon City",
-  "description": "SwanBay Saigon City",
+  "name": "DuLand – Bất động sản",
+  "short_name": "DuLand",
+  "description": "DuLand – Bất động sản",
   "start_url": "../../index.html",
   "display_override": [
     "window-controls-overlay"
