@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/brand-preview.png" alt="DuLand – Saigon Residences City" width="760">
-
 # DuLand Residences
 
 **Saigon Residences City**
@@ -42,10 +40,6 @@ Website giới thiệu dự án bất động sản DuLand. Đây là website t�
 
 ## Bộ nhận diện thương hiệu
 
-<div align="center">
-<img src="assets/images/icon-192.png" alt="Biểu tượng DuLand" width="96">
-</div>
-
 | Thành phần | Mô tả |
 |---|---|
 | Tên | **DuLand Residences** |
@@ -82,16 +76,15 @@ Logo trong **màn hình loading** không phải file ảnh. Nó là path SVG n�
 │   ├── album--*.html           #   Album ảnh
 │   ├── virtual-360.html        #   Tour 360°
 │   └── embed/                  #   Trang nhúng tour 360°
-├── assets/
-│   ├── css/                    # app.css (giao diện chính, các tuỳ biến DuLand ở cuối file)
-│   ├── js/                     # common.js (loader, hiệu ứng, popup 360°)
-│   ├── images/                 # Ảnh, logo, favicon, icon ứng dụng
-│   ├── fonts/                  # Font chữ
-│   ├── media/                  # Video nền
-│   ├── data/                   # webmanifest.json, dữ liệu tin tức (JSON)
-│   ├── system/                 # paths.js, runtime.js (ánh xạ đường dẫn offline)
-│   └── vendor/                 # Tài nguyên bên thứ ba
-└── docs/                       # Ảnh minh hoạ cho README
+└── assets/
+    ├── css/                    # app.css (giao diện chính, các tuỳ biến DuLand ở cuối file)
+    ├── js/                     # common.js (loader, hiệu ứng, popup 360°)
+    ├── images/                 # Ảnh, logo, favicon, icon ứng dụng
+    ├── fonts/                  # Font chữ
+    ├── media/                  # Video nền
+    ├── data/                   # webmanifest.json, dữ liệu tin tức (JSON)
+    ├── system/                 # paths.js, runtime.js (ánh xạ đường dẫn offline)
+    └── vendor/                 # Tài nguyên bên thứ ba
 ```
 
 > Mọi đường dẫn trong site đều là **đường dẫn tương đối**, nên chép thư mục đi đâu cũng chạy được.
