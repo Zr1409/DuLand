@@ -23,8 +23,6 @@ Website giới thiệu dự án bất động sản DuLand. Đây là website t�
 - [Cấu trúc thư mục](#cấu-trúc-thư-mục)
 - [Chạy trên máy](#chạy-trên-máy)
 - [Tour 360°](#tour-360)
-- [Thông tin liên hệ (đang tạm ẩn)](#thông-tin-liên-hệ-đang-tạm-ẩn)
-- [Deploy](#deploy)
 - [Quy ước commit](#quy-ước-commit)
 - [Tác giả](#tác-giả)
 
@@ -111,32 +109,6 @@ Tour 360° là một **iframe nhúng từ dịch vụ bên ngoài** (`moonwebhub
 Số đo trong CSS lấy từ mã nguồn của tour. Nếu bên cung cấp tour đổi bố cục, chỉ cần chỉnh lại toạ độ trong khối CSS đó.
 
 > ⚠️ Logo gốc của tour chỉ bị **che**, không bị xoá, vì nó nằm trên máy chủ của bên khác. Nội dung tour (ảnh 360°, tên phân khu) vẫn là của dự án gốc. Cách triệt để là đặt làm một tour 360° riêng mang thương hiệu DuLand.
-
-## Thông tin liên hệ (đang tạm ẩn)
-
-Hotline, địa chỉ, mạng xã hội và nút "Đặt vé" đang **tạm ẩn** bằng CSS ở cuối `assets/css/app.css` (khối có comment `DuLand: tạm ẩn thông tin liên hệ cũ`). Khi có thông tin mới:
-
-1. Sửa số điện thoại và link mạng xã hội trong `index.html` và `pages/*.html`.
-2. Xoá khối CSS ẩn đó.
-
-## Deploy
-
-Site chạy trên **Vercel** và tự deploy lại mỗi khi push lên nhánh `main`.
-
-| Cài đặt | Giá trị |
-|---|---|
-| Framework Preset | `Other` |
-| Build Command | *(để trống)* |
-| Output Directory | *(để trống)* |
-| Tên miền | `duland.tranvandu.cv` (Vercel → Settings → Domains) |
-
-DNS: tạo bản ghi `CNAME` tên `duland`, trỏ tới `cname.vercel-dns.com`.
-
-```bash
-git add .
-git commit -m "feat: describe the change"
-git push
-```
 
 ## Quy ước commit
 
