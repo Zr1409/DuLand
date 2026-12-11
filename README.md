@@ -92,6 +92,7 @@ Sau đó mở **http://localhost:8080**.
 | `assets/images/logo-grey.svg` | Footer, chữ màu champagne |
 | `assets/images/logo-gradient.svg` | Logo gradient chuyển động |
 | `assets/images/logo-pattern.svg` | Dải hoa văn lặp ngang |
+| `assets/images/logo-360.svg` | Logo cắt sát viền, màu navy của tour, dùng trong tour 360° |
 | `assets/images/favicon.ico` | Favicon (16/32/48/64 px) |
 | `assets/images/icon-192.png`, `icon-512.png`, `maskable-icon.png`, `apple-touch-icon.png` | Icon ứng dụng / PWA |
 | `assets/js/common.js` (`.stroke-line`, `.load-bottom`) | Nét vẽ và phần tô logo trong màn hình loading |
@@ -102,10 +103,12 @@ Sau đó mở **http://localhost:8080**.
 
 Tour 360° là một **iframe nhúng từ dịch vụ bên ngoài** (`moonwebhub.online`), mở từ nút `360°` trên header. Nội dung bên trong iframe không chỉnh sửa được, nên logo DuLand được **phủ lên** vị trí logo cũ của tour bằng CSS ở cuối `assets/css/app.css` (khối có comment `DuLand: tour 360°`):
 
-- Góc trái trên: hộp trắng chứa `logo.svg`
-- Thanh menu dưới (màn hình rộng ≥ 1100px): ô trắng nhỏ chứa `logo.svg`
+- Logo dùng `assets/images/logo-360.svg`: bản cắt sát viền, màu navy `#213c57` của tour
+- Nền kem (`#fffbeb` → `#fefce8`), bo góc và đổ bóng lấy đúng theo thanh menu của tour, để hai bên liền mạch
+- Góc trái trên: hộp kem đủ lớn để che cả logo thường lẫn logo vuông mà một số cảnh dùng
+- Thanh menu dưới (chỉ có từ 1280px): logo đặt đúng chỗ logo cũ, cỡ 44px và 56px từ 1536px
 
-Nếu bên cung cấp tour đổi bố cục, chỉ cần chỉnh lại toạ độ trong khối CSS đó. Cách triệt để hơn là đặt làm tour 360° riêng mang thương hiệu DuLand.
+Số đo trong CSS lấy từ mã nguồn của tour. Nếu bên cung cấp tour đổi bố cục, chỉ cần chỉnh lại toạ độ trong khối CSS đó. Cách triệt để hơn là đặt làm tour 360° riêng mang thương hiệu DuLand.
 
 ## Thông tin liên hệ (đang tạm ẩn)
 
