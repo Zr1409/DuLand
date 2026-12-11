@@ -4,3 +4,16 @@
 .hotline,.booking,.box-info .info-office,.box-info .info-add,.box-info .info-phone,.box-info .social,
 a[href^="tel:"],a[href^="mailto:"],a[href*="zalo.me"],a[href*="swanbay.connectedliving"],
 a[href*="facebook.com/swanbay"],a[href*="booking.swanbay"]{display:none!important}
+
+/* DuLand: tour 360° là iframe của bên thứ ba (moonwebhub.online), không sửa được nội dung bên trong,
+   nên phủ logo DuLand lên vị trí logo cũ ở góc trái trên và trên thanh menu dưới. */
+.video-list .logo{left:.9vw!important;top:.5vw!important;width:9.8vw!important;height:6.4vw!important;min-width:0!important;
+  z-index:110!important;background:#fff;border-radius:.6vw;box-shadow:0 4px 18px rgba(20,35,60,.18);pointer-events:none}
+.video-list .logo:before{opacity:0!important}
+.video-list .logo:after{opacity:1!important;background:url(../images/logo.svg) center/contain no-repeat!important;top:8%!important;left:6%!important;right:6%!important;bottom:8%!important;width:auto!important;height:auto!important;position:absolute!important;transform:none!important}
+@media (min-width:1100px){
+  .video-wrap.virtual::after{content:"";position:absolute;z-index:5;pointer-events:none;
+    left:calc(50% - min(25.2vw, 386px));bottom:max(35px, calc(5vw - 41px));width:min(60px, 4.5vw);height:34px;transform:translate(-50%,50%);
+    background:#fff url(../images/logo.svg) center/92% auto no-repeat;border-radius:8px}
+}
+@media (max-width:1099px){.video-list .logo{width:96px!important;height:62px!important;left:10px!important;top:10px!important;border-radius:8px}}
